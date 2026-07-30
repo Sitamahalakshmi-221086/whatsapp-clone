@@ -57,11 +57,28 @@ if (!selectedChat) {
  return (
   
   <div className="chat-window">
-
     <div className="chat-header">
-      <h2>{selectedChat.name}</h2>
+
+    <div className="chat-user">
+
+    <div className="profile-pic">
+      {selectedChat.name.charAt(0)}
     </div>
 
+    <div className="user-info">
+      <h2>{selectedChat.name}</h2>
+      <span>online</span>
+    </div>
+
+  </div>
+
+  <div className="chat-actions">
+    <button>🔍</button>
+    <button>📞</button>
+    <button>🎥</button>
+  </div>
+
+  </div>
     <div className="messages-container">
 
       {
@@ -82,23 +99,46 @@ if (!selectedChat) {
     </div>
 
     <div className="message-input">
+    
 
-      <textarea
-        value={text}
-        onChange={(e) => setText(e.target.value)}
-        onKeyDown={(e) => {
-          if (e.key === "Enter" && !e.shiftKey) {
-            e.preventDefault();
-            handleSendMessage();
-          }
-        }}
-      />
+    <button className="emoji-button">
+    😊
+     </button>
 
-      <button onClick={handleSendMessage}>
-        Send
-      </button>
+    <button className="attach-button">
+    📎
+    </button>
 
-    </div>
+  <textarea
+    value={text}
+    onChange={(e) => setText(e.target.value)}
+    onKeyDown={(e) => {
+      if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();
+        handleSendMessage();
+      }
+    }}
+    placeholder="Type a message"
+    />
+    {
+    text.trim() === "" ? (
+    <button className="mic-button">
+      🎤
+    </button>
+    ) : (
+    <button
+      className="send-button"
+      onClick={handleSendMessage}
+    >
+      ➤
+    </button>
+    )
+   }
+   
+
+   </div>
+
+    
 
   </div>
   
