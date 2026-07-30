@@ -1,0 +1,35 @@
+/* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  display : flex;
+}
+.container .sidebar{
+  flex : 1;
+}
+.container .chatwindow{
+  flex:2;
+}
+
+*/
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 300px;
+}
+
+.chatwindow {
+  flex: 1;
+}
