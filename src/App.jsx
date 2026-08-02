@@ -1,4 +1,6 @@
-       
+   
+
+  
 import './App.css';
 import { useState } from "react";
 import { listOfChats } from './data/chats';
@@ -17,7 +19,8 @@ function App() {
   }
 
   return (
-    <div className="container">
+
+    <div className="app">
 
       <div className="sidebar">
         <Sidebar
@@ -35,6 +38,7 @@ function App() {
       </div>
 
     </div>
+
   );
 }
 

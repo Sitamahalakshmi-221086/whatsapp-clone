@@ -4,6 +4,8 @@ export const listOfMessages = [
     chatId: 1,
     sender: "Siva",
     text: "Hello"
+   
+  
   },
   {
     id: 2,

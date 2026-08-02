@@ -1,0 +1,186 @@
+   
+
+
+
+
+.sidebar {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+}
+
+
+/* HEADER */
+
+.sidebar-header {
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 15px;
+
+  background-color: #f0f2f5;
+
+  flex-shrink: 0;
+}
+
+.sidebar-profile {
+  width: 40px;
+  height: 40px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #ddd;
+
+  font-size: 20px;
+}
+
+.sidebar-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.sidebar-actions button {
+  border: none;
+  background: transparent;
+
+  font-size: 20px;
+
+  cursor: pointer;
+}
+
+
+/* SEARCH */
+
+.search-container {
+  padding: 8px 12px;
+
+  background-color: white;
+}
+
+.search-container input {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: none;
+  outline: none;
+
+  background-color: #f0f2f5;
+
+  padding: 10px 15px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+}
+
+
+/* CHAT LIST */
+
+.chat-list {
+  flex: 1;
+
+  overflow-y: auto;
+}
+
+
+/* CHAT ITEM */
+
+.chat-item {
+  display: flex;
+  align-items: center;
+
+  padding: 10px 15px;
+
+  cursor: pointer;
+
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.chat-item:hover {
+  background-color: #f5f5f5;
+}
+
+
+/* CHAT PROFILE */
+
+.chat-item .profile-pic {
+  width: 48px;
+  height: 48px;
+
+  margin-right: 12px;
+
+  flex-shrink: 0;
+}
+
+
+/* CHAT INFORMATION */
+
+.chat-info {
+  flex: 1;
+
+  min-width: 0;
+}
+
+.chat-name {
+  display: flex;
+  justify-content: space-between;
+
+  font-weight: 500;
+}
+
+.chat-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.last-message {
+  flex: 1;
+  min-width: 0;
+
+  color: #667781;
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+.chat-time {
+  font-size: 11px;
+
+  color: #667781;
+}
+
+.unread-count {
+  min-width: 20px;
+  height: 20px;
+
+  padding: 0 5px;
+
+  border-radius: 999px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #25d366;
+
+  color: white;
+
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
