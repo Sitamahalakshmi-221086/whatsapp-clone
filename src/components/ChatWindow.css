@@ -34,7 +34,8 @@
   flex-shrink: 0;
 }
 
-.chat-user {
+.chat-user,
+.user-profile {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -114,12 +115,16 @@
   display: flex;
   justify-content: flex-end;
 
+  width: 100%;
+
   margin: 4px 0;
 }
 
 .receive {
   display: flex;
   justify-content: flex-start;
+
+  width: 100%;
 
   margin: 4px 0;
 }
@@ -146,6 +151,14 @@
   overflow-wrap: anywhere;
 
   word-break: break-word;
+}
+
+.send .message-content {
+  margin-left: auto;
+}
+
+.receive .message-content {
+  margin-right: auto;
 }
 
 .send .message-content {
@@ -271,6 +284,10 @@
   position: relative;
 
   flex-shrink: 0;
+
+  width: 100%;
+
+  box-sizing: border-box;
 }
 
 .message-input textarea {
@@ -293,6 +310,8 @@
   max-height: 100px;
 
   min-width: 0;
+
+  width: 100%;
 }
 
 
